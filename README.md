@@ -35,6 +35,25 @@
 - CSS
 - JavaScript
 
+---
+
+## 🚀 Featured Projects
+
+### 💱 Currency Converter
+
+A modern currency converter built using Java and Spring Boot.
+
+- Java 25
+- Spring Boot
+- HTML, CSS & JavaScript
+- Frankfurter API
+- Docker & Render
+
+🔗 [Live Demo](https://currency-converter-s960.onrender.com/)
+
+💻 [Source Code](https://github.com/hk5818171-tech/currency-converter-spring-boot)
+
+
 ###  2026 Goals
 - Improve DSA and problem-solving skills
 - Build real-world projects
