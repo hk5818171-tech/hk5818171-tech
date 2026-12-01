@@ -8,7 +8,7 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hk5818171-tech&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=hk5818171-tech&label=Profile%20Views&color=8B5CF6&style=plastic"/>
 </p>
 
 
