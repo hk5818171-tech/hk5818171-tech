@@ -14,7 +14,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;B.Tech+CSE+Student;Java+%7C+C%2B%2B+%7C+Python;Learning+MERN+Stack;Aspiring+Software+Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=8A5CF6&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;B.Tech+CSE+Student;Java+%7C+Spring+Boot+Developer;Exploring+MERN+Stack;Learning+DSA+%26+Problem+Solving;Dream+Big+%7C+Code+Bigger" />
 </p>
 
 
