@@ -7,9 +7,11 @@
 <h3 align="center">B.Tech CSE Student | Aspiring Software Developer</h3>
 
 
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hk5818171-tech&label=Profile%20Views&color=8B5CF6&style=plastic"/>
+  <img src="https://komarev.com/ghpvc/?username=hk5818171-tech&label=PROFILE%20VIEWS&color=8A2BE2&style=flat" alt="Profile Views" />
 </p>
+
 
 
 
