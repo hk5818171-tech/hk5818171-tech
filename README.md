@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" />
-</p>
-
-<p align="center">
   <img src="github-banner.png" width="100%" alt="Happy Tiwari - GitHub Profile Banner"/>
 </p>
 
