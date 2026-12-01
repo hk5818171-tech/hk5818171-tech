@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="github-banner.png" width="100%" />
+</p>
 <h1 align="center">Hii , I'm Happy Tiwari</h1>
 
 <h3 align="center">B.Tech CSE Student | Aspiring Software Developer</h3>
