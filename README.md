@@ -83,8 +83,16 @@ A modern currency converter built using Java and Spring Boot.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hk5818171-tech&layout=compact&theme=tokyonight" height="165"/>
 </p>
 
+---
 
 ---
+
+## 🐍 My GitHub Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hk5818171-tech/hk5818171-tech/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
+
 
 ## 🛠️ Tech Stack
 
